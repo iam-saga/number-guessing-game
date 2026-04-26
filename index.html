@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../javaScript/game.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+
+<body>
+<div class="card" id="card">
+  <div class="badge"> Mini Game</div>
+  <h1>Guess the<br>Number</h1>
+  <p class="subtitle">1 – 100 · 7 attempts</p>
+
+  <div class="stats">
+    <div class="stat-box">
+      <div class="stat-label">Attempts Left</div>
+      <div class="stat-value" id="attempts-left">7</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Score</div>
+      <div class="stat-value" id="score-val">0</div>
+    </div>
+  </div>
+
+  <div class="range-hint">Range: <span id="low-hint">1</span> — <span id="high-hint">100</span></div>
+
+  <div class="bar-wrap"><div id="bar"></div></div>
+
+  <div id="history"></div>
+
+  <div id="message" class="hidden">Make your first guess!</div>
+
+  <div class="input-row">
+    <input type="number" id="guess-input" min="1" max="100" placeholder="?" />
+    <button id="guess-btn">GO</button>
+  </div>
+
+  <button id="restart-btn">↺ New Game</button>
+</div>
+</body>
+</html>
